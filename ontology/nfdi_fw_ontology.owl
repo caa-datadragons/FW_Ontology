@@ -47,15 +47,21 @@ fw:hasValue rdf:type owl:DatatypeProperty ;
 #    Classes
 #################################################################
 
+###  http://w3id.org/fw_ontology/CertainValue
+fw:CertainValue rdf:type owl:Class ;
+    rdfs:comment "Represents a value that is considered certain to be correct. It holds exactly one value, with no uncertainty regarding its correctness."@en .
+	
+###  http://w3id.org/fw_ontology/CertainResourceValue
+fw:CertainResourceValue rdf:type owl:Class ;
+                       rdfs:subClassOf fw:CertainValue .
+
 ###  http://w3id.org/fw_ontology/FuzzinessWobblinessResourceValue
 fw:FuzzinessWobblinessResourceValue rdf:type owl:Class ;
                                          rdfs:subClassOf fw:FuzzinessWobblinessValue .
 
-
 ###  http://w3id.org/fw_ontology/FuzzinessWobblinessValue
 fw:FuzzinessWobblinessValue rdf:type owl:Class ;
                                  rdfs:comment "An object representing a set of vague and uncertain values or ranges. The provided values or ranges represent the current best values. It might be further qualified by the hasConfidence property."@en .
-
 
 ###  http://w3id.org/fw_ontology/UncertainValue
 fw:UncertainValue rdf:type owl:Class ;
